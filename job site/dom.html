@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dom.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h2 id="sum"></h2>
+    <ul id="container"></ul>
+    <div id="can"></div> 
+    <script>
+        // const container = document.getElementById("container");
+        // const images =[
+        //     "image/Muhammadu-removebg-preview.png",
+        //     "image/find-job-concept-photo-removebg-preview.png",
+        //     "image/father-removebg-preview.png"
+        // ];
+        // images.forEach(src => {
+        //    const img = document.createElement("img");
+        //    img.src = src;
+        //     container.appendChild(img);
+        // });
+
+        // const con = document.getElementById("can");
+        // const pic =[
+        //     "image/father-removebg-preview.png",
+        //     "image/father-removebg-preview.png",
+        //     "image/father-removebg-preview.png"
+
+        // ];
+        // pic.forEach(element => {
+        //     const img = document.createElement("img");
+        //     img.src=element;
+        //     con.appendChild(img);
+
+        // });
+        
+        const nav = document.createElement("nav");
+        const logo = document.createElement("h2");
+        logo.className ="logo";
+        logo.textContent ="B.Y.Z";
+        nav.appendChild(logo);
+        const navlink = document.createElement("ul");
+        const link =  ["Home", "Services", "Contact", "Blog", "Suggestion"];
+        link.forEach(list => {
+            const li = document.createElement("li");
+            li.textContent=list;
+            navlink.appendChild(li);
+        });  
+        const topBtn = document.createElement("div")
+        topBtn.className="top";
+        const loginBtn = document.createElement("button");
+        loginBtn.className="log-btn";
+        loginBtn.textContent = "LogIn";
+        const regBtn =document.createElement("button");
+        regBtn.className = "reg-btn";
+        regBtn.textContent = "Register";
+
+        
+        nav.appendChild(navlink);
+        topBtn.appendChild(loginBtn)
+        topBtn.appendChild(regBtn);
+        nav.appendChild(topBtn);
+        document.body.appendChild(nav); 
+        
+        const hero = document.createElement("div");
+        hero.className= "hero";
+        const heading = document.createElement("h1");
+        heading.className= "head";
+        heading.textContent = "Muhammd Bello Yusha'u Personal Portfolio"
+        const heroText = document.createElement("p");
+        heroText.className="hero-text";
+        heroText.textContent ="Here you will find a curated collection of my work that reflects my passion for software develoment.";
+        const heroText2 = document.createElement("p");
+        heroText2.className="hero-text";
+        heroText2.textContent="With a strong belief in the power of a good development that communicate ideas and evoke emotions.";  
+        hero.appendChild(heading);                  
+        hero.appendChild(heroText);
+        hero.appendChild(heroText2)
+        document.body.appendChild(hero);
+
+        const pic = document.createElement("div");
+        pic.className="picture";
+        const photo = document.createElement("img");
+        photo.src = "image/developer.jpg";
+        photo.alt="my picture";
+
+        pic.appendChild(photo);
+        document.body.appendChild(pic);
+
+
+        const multiplePic = document.createElement("div");
+        multiplePic.className = "multiple";
+        const mult = [
+            "image/developer.jpg",
+            "image/father-removebg-preview.png",
+            "image/find-job-concept-photo-removebg-preview.png",
+            "image/Muhammadu-removebg-preview.png"
+        ]
+        mult.forEach(element => {
+            const img = document.createElement("img");
+            img.src = element;
+            multiplePic.appendChild(img);
+        });
+        document.body.appendChild(multiplePic);
+         
+        
+        const array = document.createElement("ul");
+        ["Muhammad", "bello", "Yushau", "Zakirai", "Gabasawa", "Kano"].forEach(element => {
+            const name = document.createElement("li");
+            name.textContent=element;
+            array.appendChild(name);
+
+        });
+        document.body.appendChild(array);
+
+
+
+        const fruit = document.createElement("ol");
+        const fru =   ["Dates", "Mango", "Painapple", "Apple", "Guava", "Banana"];
+      fru.forEach((element,index) => {
+            const list = document.createElement("li");
+            list.textContent= index +" "+element;
+            fruit.appendChild(list );
+        });
+        document.body.appendChild(fruit);
+
+        const number= [5,10,15,20]
+        let sum =0;
+        number.forEach(num => {
+            sum+=num;
+           
+        });
+        document.getElementById("sum").innerHTML="sum"+ sum
+        document.write("total is = "+sum)
+        document.write("total amount")
+
+
+    const fruits = ["lemon","apple", "banana"]
+    fruits.forEach((fruit,hii) => {
+        console.log(` ${hii + 1} ${fruit.toUpperCase()}`);
+    });
+    
+    const nasir =["muhammmad","bello","yushau"];
+    nasir.forEach((element, index) => {
+        
+    
+        console.log(`${index+1} ${element.toUpperCase()}`)
+        document.write(` ${index + 1}${element}`)
+
+    });
+    
+
+    const users =[
+        {Name:"Ali" , age:20},
+        {Name:"Maryam", age:25},
+        {Name:"bohn", age:30}
+    ];
+    users.forEach(user=>{
+        console.log(`${user.Name}, ${user.age}`);
+         document.write(` ${user.Name} ${user.age}`);
+  
+    });
+    const tajo = ["home", "contact", "about","help"];
+    const zulai = document.getElementById("container");
+    tajo.forEach(element => {
+        const zulaiha = document.createElement("li");
+        zulaiha.textContent=element;
+        zulai.appendChild(zulaiha)
+ 
+    });
+    const abu = document.createElement("ul");
+    const abuba=["hi", "hello", "hi", "hi"]
+    abuba.forEach(element => {
+        const abubakar =document.createElement("li");
+        abubakar.textContent=element;
+        abu.appendChild(abubakar)
+    });
+    document.body.appendChild(abu)
+   
+    </script>
+</body>
+</html>

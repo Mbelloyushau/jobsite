@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 70px;
+}
+nav h2{
+    margin-left: 20px;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style: none;
+}
+nav li{
+    padding: 20px;
+}
+.buttons{
+    display: flex;
+    gap: 20px;
+}
+ .btn-login{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+.btn-register{
+    padding: 5px 20px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px; 
+    margin-right: 20px;   
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 80px;
+}
+
+.text-section{
+    max-width: 50%;
+}
+.text-section h1{
+    font-size: 32px;
+}
+
+.text-section p {
+    color: #444;
+    margin: 15px 0;
+    font-family: 'Franklin Gothic Medium';
+}
+.search-box{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+.search-box input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.search-box button{
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.image-section img{
+    max-width: 500px;
+}
+@media (max-width:600px) {
+    nav ul{
+        display: none;
+    }
+    .text-section h1{
+        font-size: 25px;
+    }
+    .text-section p{
+        font-size: 15px;
+    }
+    .search-box{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .search-box input{
+        padding: 10px 30px;
+    }
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+    }
+     .image-section img {
+        
+     }
+}
+@media (max-width:1024px) {
+    .image-section img{
+        
+    }
+}

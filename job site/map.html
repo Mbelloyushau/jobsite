@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="cal"></div>
+
+    <script>
+        
+        let numbers = [1,2,3,4,5];
+        let doubled= numbers.map(num => num*2);
+        console.log(doubled);
+
+        let variable = [10,20,30,40,50];
+        let triple =variable.map(num => num*3);
+        console.log(triple);
+
+        let forth =[2,4,6,8,10];
+        let forthed = forth.map(num=> num/2);
+        console.log(forthed);
+
+        // to extract names
+        let users =[
+            {name:"bello", age:20},
+            {name:"abubakar" , age: 25},
+            {name: "muhammad", age: 30},
+            {name: "sardauna", age: 40},
+            {name: "talatuwa", age: 50}
+        ];
+        let user = users.map(user => user.name);
+        let user1 = users.map(user=>user.age)
+        console.log(user);
+        console.log(user1);
+
+        // use with index
+
+        let fruit =["apple", "banana", "mango"];
+        let fruitList = fruit.map((fruits,index) => `${index + 1} ${fruit}` )
+        console.log(fruitList)
+    
+       
+    </script>
+</body>
+</html>
